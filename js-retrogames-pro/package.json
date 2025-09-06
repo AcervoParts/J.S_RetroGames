@@ -1,0 +1,28 @@
+{
+  "name": "js-retrogames-pro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 5173",
+    "build": "next build",
+    "start": "next start -p ${PORT:-5173}",
+    "lint": "eslint .",
+    "install-setup": "echo \"Install: pnpm i || npm i\"",
+    "deploy": "echo \"Deploy on Vercel/GitHub Pages per README\""
+  },
+  "dependencies": {
+    "next": "14.2.4",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "lucide-react": "0.460.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "10.4.17",
+    "postcss": "8.4.35",
+    "tailwindcss": "3.4.7",
+    "typescript": "5.4.5",
+    "@types/node": "20.11.30",
+    "@types/react": "18.2.66"
+  }
+}

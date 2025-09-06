@@ -1,0 +1,906 @@
+{
+  "consoles": [
+    {
+      "id": "snes",
+      "name": "Super Nintendo (SNES)",
+      "core": "snes9x"
+    },
+    {
+      "id": "n64",
+      "name": "Nintendo 64 (N64)",
+      "core": "mupen64plus"
+    },
+    {
+      "id": "ps1",
+      "name": "PlayStation 1 (PS1/PSX)",
+      "core": "mednafen_psx_hw"
+    },
+    {
+      "id": "ps2",
+      "name": "PlayStation 2 (PS2)",
+      "core": "pcsx2"
+    },
+    {
+      "id": "xbox",
+      "name": "Xbox 360 / Xbox One (via cloud/links)",
+      "core": "xenia"
+    }
+  ],
+  "games": [
+    {
+      "console": "snes",
+      "title": "ActRaiser",
+      "slug": "actraiser",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Chrono Trigger",
+      "slug": "chrono-trigger",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Contra III: The Alien Wars",
+      "slug": "contra-iii-the-alien-wars",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Donkey Kong Country 1",
+      "slug": "donkey-kong-country-1",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Donkey Kong Country 2",
+      "slug": "donkey-kong-country-2",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Donkey Kong Country 3",
+      "slug": "donkey-kong-country-3",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "EarthBound",
+      "slug": "earthbound",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Final Fantasy III (VI no Japão)",
+      "slug": "final-fantasy-iii-(vi-no-japão)",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "F-Zero",
+      "slug": "f-zero",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Kirby Super Star",
+      "slug": "kirby-super-star",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Mega Man X",
+      "slug": "mega-man-x",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Mortal Kombat",
+      "slug": "mortal-kombat",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Mortal Kombat II",
+      "slug": "mortal-kombat-ii",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Secret of Mana",
+      "slug": "secret-of-mana",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Star Fox",
+      "slug": "star-fox",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Street Fighter II: Champion Edition",
+      "slug": "street-fighter-ii-champion-edition",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Street Fighter II: Hyper Fighting",
+      "slug": "street-fighter-ii-hyper-fighting",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Street Fighter II: Turbo",
+      "slug": "street-fighter-ii-turbo",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Super Castlevania IV",
+      "slug": "super-castlevania-iv",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Super Mario Kart",
+      "slug": "super-mario-kart",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Super Mario RPG: Legend of the Seven Stars",
+      "slug": "super-mario-rpg-legend-of-the-seven-stars",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Super Mario World",
+      "slug": "super-mario-world",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Super Metroid",
+      "slug": "super-metroid",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "The Legend of Zelda: A Link to the Past",
+      "slug": "the-legend-of-zelda-a-link-to-the-past",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "snes",
+      "title": "Yoshi’s Island: Super Mario World 2",
+      "slug": "yoshis-island-super-mario-world-2",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "1080° Snowboarding",
+      "slug": "1080°-snowboarding",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Banjo-Kazooie",
+      "slug": "banjo-kazooie",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Banjo-Tooie",
+      "slug": "banjo-tooie",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Conker’s Bad Fur Day",
+      "slug": "conkers-bad-fur-day",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Donkey Kong 64",
+      "slug": "donkey-kong-64",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "F-Zero X",
+      "slug": "f-zero-x",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "GoldenEye 007",
+      "slug": "goldeneye-007",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Mario Kart 64",
+      "slug": "mario-kart-64",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Mario Party",
+      "slug": "mario-party",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Mario Party 2",
+      "slug": "mario-party-2",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Mario Party 3",
+      "slug": "mario-party-3",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Mario Tennis",
+      "slug": "mario-tennis",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Paper Mario",
+      "slug": "paper-mario",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Perfect Dark",
+      "slug": "perfect-dark",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Pokémon Snap",
+      "slug": "pokémon-snap",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Pokémon Stadium",
+      "slug": "pokémon-stadium",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Star Fox 64",
+      "slug": "star-fox-64",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Star Wars: Rogue Squadron",
+      "slug": "star-wars-rogue-squadron",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Star Wars: Shadows of the Empire",
+      "slug": "star-wars-shadows-of-the-empire",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Super Mario 64",
+      "slug": "super-mario-64",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Super Smash Bros.",
+      "slug": "super-smash-bros.",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "slug": "the-legend-of-zelda-ocarina-of-time",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "The Legend of Zelda: Majora’s Mask",
+      "slug": "the-legend-of-zelda-majoras-mask",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Turok: Dinosaur Hunter",
+      "slug": "turok-dinosaur-hunter",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "n64",
+      "title": "Wave Race 64",
+      "slug": "wave-race-64",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Breath of Fire III",
+      "slug": "breath-of-fire-iii",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Castlevania: Symphony of the Night",
+      "slug": "castlevania-symphony-of-the-night",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Chrono Cross",
+      "slug": "chrono-cross",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Crash Bandicoot 2: Cortex Strikes Back",
+      "slug": "crash-bandicoot-2-cortex-strikes-back",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Final Fantasy VII",
+      "slug": "final-fantasy-vii",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Final Fantasy IX",
+      "slug": "final-fantasy-ix",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Final Fantasy Tactics",
+      "slug": "final-fantasy-tactics",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Gran Turismo",
+      "slug": "gran-turismo",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Gran Turismo 2",
+      "slug": "gran-turismo-2",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Legend of Mana",
+      "slug": "legend-of-mana",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Legacy of Kain: Soul Reaver",
+      "slug": "legacy-of-kain-soul-reaver",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "MediEvil",
+      "slug": "medievil",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Metal Gear Solid",
+      "slug": "metal-gear-solid",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Oddworld: Abe’s Oddysee",
+      "slug": "oddworld-abes-oddysee",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Parasite Eve",
+      "slug": "parasite-eve",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Resident Evil 2",
+      "slug": "resident-evil-2",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Ridge Racer Type 4",
+      "slug": "ridge-racer-type-4",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Silent Hill",
+      "slug": "silent-hill",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Spyro the Dragon",
+      "slug": "spyro-the-dragon",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Suikoden II",
+      "slug": "suikoden-ii",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Tekken 3",
+      "slug": "tekken-3",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Tomb Raider",
+      "slug": "tomb-raider",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Tony Hawk’s Pro Skater",
+      "slug": "tony-hawks-pro-skater",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Vagrant Story",
+      "slug": "vagrant-story",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps1",
+      "title": "Wipeout XL",
+      "slug": "wipeout-xl",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Devil May Cry",
+      "slug": "devil-may-cry",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Devil May Cry 3",
+      "slug": "devil-may-cry-3",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Final Fantasy X",
+      "slug": "final-fantasy-x",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "God of War",
+      "slug": "god-of-war",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "God of War 2",
+      "slug": "god-of-war-2",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Grand Theft Auto III",
+      "slug": "grand-theft-auto-iii",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Grand Theft Auto: Vice City",
+      "slug": "grand-theft-auto-vice-city",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Grand Theft Auto: San Andreas",
+      "slug": "grand-theft-auto-san-andreas",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Gran Turismo 4",
+      "slug": "gran-turismo-4",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Ico",
+      "slug": "ico",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Jak and Daxter: The Precursor Legacy",
+      "slug": "jak-and-daxter-the-precursor-legacy",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Kingdom Hearts",
+      "slug": "kingdom-hearts",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Kingdom Hearts II",
+      "slug": "kingdom-hearts-ii",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Metal Gear Solid 2",
+      "slug": "metal-gear-solid-2",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Metal Gear Solid 3",
+      "slug": "metal-gear-solid-3",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Need for Speed: Most Wanted",
+      "slug": "need-for-speed-most-wanted",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Okami",
+      "slug": "okami",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Persona 4",
+      "slug": "persona-4",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Prince of Persia: The Sands of Time",
+      "slug": "prince-of-persia-the-sands-of-time",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Ratchet & Clank: Up Your Arsenal",
+      "slug": "ratchet-and-clank-up-your-arsenal",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Resident Evil 4",
+      "slug": "resident-evil-4",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Shadow Hearts: Covenant",
+      "slug": "shadow-hearts-covenant",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Shadow of the Colossus",
+      "slug": "shadow-of-the-colossus",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Silent Hill 2",
+      "slug": "silent-hill-2",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "ps2",
+      "title": "Tony Hawk’s Pro Skater 3",
+      "slug": "tony-hawks-pro-skater-3",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Alan Wake",
+      "slug": "alan-wake",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Assassin’s Creed II",
+      "slug": "assassins-creed-ii",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Batman: Arkham City",
+      "slug": "batman-arkham-city",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "BioShock",
+      "slug": "bioshock",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Borderlands 2",
+      "slug": "borderlands-2",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Call of Duty 4: Modern Warfare",
+      "slug": "call-of-duty-4-modern-warfare",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Call of Duty: Modern Warfare 2",
+      "slug": "call-of-duty-modern-warfare-2",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Dark Souls",
+      "slug": "dark-souls",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Fallout 3",
+      "slug": "fallout-3",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Forza Horizon",
+      "slug": "forza-horizon",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Gears of War",
+      "slug": "gears-of-war",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Gears of War 2",
+      "slug": "gears-of-war-2",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Grand Theft Auto IV",
+      "slug": "grand-theft-auto-iv",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Halo 3",
+      "slug": "halo-3",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Halo: Reach",
+      "slug": "halo-reach",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Limbo",
+      "slug": "limbo",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Mass Effect 2",
+      "slug": "mass-effect-2",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Minecraft",
+      "slug": "minecraft",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Ori and the Blind Forest",
+      "slug": "ori-and-the-blind-forest",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Portal 2",
+      "slug": "portal-2",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Red Dead Redemption",
+      "slug": "red-dead-redemption",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Splinter Cell: Chaos Theory",
+      "slug": "splinter-cell-chaos-theory",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "Sunset Overdrive",
+      "slug": "sunset-overdrive",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "The Elder Scrolls V: Skyrim",
+      "slug": "the-elder-scrolls-v-skyrim",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    },
+    {
+      "console": "xbox",
+      "title": "The Witcher 3: Wild Hunt",
+      "slug": "the-witcher-3-wild-hunt",
+      "romUrl": "",
+      "note": "Adicione a URL da ROM de origem legal em data/games.json ou via painel."
+    }
+  ]
+}
